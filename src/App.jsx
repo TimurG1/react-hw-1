@@ -17,8 +17,8 @@ function App() {
       <a href={link.href}> {link.name}</a>
       <p>Result: {a + b}</p>
       <ul>
-        {colors.map((color) => {
-          return <li>{color}</li>;
+        {colors.map((color, i) => {
+          return <li key={i}>{color}</li>;
         })}
       </ul>
     </main>
